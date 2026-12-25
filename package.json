@@ -1,0 +1,13 @@
+{
+  "name": "mini-mart",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.ts",
+    "build": "tsc --noEmit",
+    "test": "node --test tests/shop.test.ts",
+    "sync": "node src/jobs/sync.ts",
+    "partner": "node src/partner.ts"
+  },
+  "devDependencies": { "typescript": "5.9.3", "@types/node": "20.19.43" }
+}
